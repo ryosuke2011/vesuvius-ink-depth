@@ -1,0 +1,6 @@
+numpy
+scipy
+pillow
+zarr
+scikit-learn
+huggingface_hub

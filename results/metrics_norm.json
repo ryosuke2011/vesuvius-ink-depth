@@ -1,0 +1,29 @@
+{
+  "protocol": "per-stack layer standardization, same split as experiment.py",
+  "thresholds_from_train": {
+    "base_std": -0.5283141136169434,
+    "lr_std": 0.2416340410709381,
+    "gbt_std": 0.44087429579856097
+  },
+  "models": {
+    "base_std": {
+      "f1_at_train_threshold": 0.6108992315655206,
+      "average_precision": 0.40761262276187243,
+      "oracle_best_f1_on_test": 0.6108992315655207,
+      "oracle_threshold": -0.21965110301971436
+    },
+    "lr_std": {
+      "f1_at_train_threshold": 0.6109071317566445,
+      "average_precision": 0.45433672596245644,
+      "oracle_best_f1_on_test": 0.6109120853687593,
+      "oracle_threshold": 0.23891405761241913
+    },
+    "gbt_std": {
+      "f1_at_train_threshold": 0.5485293842858069,
+      "average_precision": 0.4365432518402289,
+      "oracle_best_f1_on_test": 0.6112534701818539,
+      "oracle_threshold": 0.03550769606131241
+    }
+  },
+  "elapsed_sec": 140.4
+}
